@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number Gussing Game</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div>
+      <h1 class="title">Number Guessing Game</h1>
+      <div>
+        <div class="mtitle">
+          <h1 class="ptitle">PLAYER 1</h1>
+          <h4 class="ctitle">Count : <span class="chance"></span></h4>
+        </div>
+        <div class="player1info">
+          <input
+            class="player1input"
+            type="number"
+            placeholder="Please Enter a number"
+          />
+          <button class="player1btn">Start</button>
+          <input
+            class="player2input"
+            type="number"
+            placeholder="Please Enter a number"
+          />
+          <button class="player2btn">Guess</button>
+          <button class="resetBtn">Restart Game</button>
+        </div>
+      </div>
+      <div>
+        <p class="error"></p>
+      </div>
+    </div>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
